@@ -4,7 +4,7 @@
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![CI](https://github.com/avtury/nohcho/actions/workflows/ci.yml/badge.svg)](https://github.com/avtury/nohcho/actions/workflows/ci.yml)
+[![CI](https://github.com/alpha-service/chechen-language-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/alpha-service/chechen-language-toolkit/actions/workflows/ci.yml)
 
 Chechen is a **critically under-resourced language** (~1.5 M speakers). This toolkit provides:
 
