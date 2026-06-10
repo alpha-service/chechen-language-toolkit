@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.tsv text eol=lf
+*.wav binary
+*.flac binary
+*.mp3 binary

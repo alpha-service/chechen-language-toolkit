@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.json.key
+service-account*.json
+
+# Data & model artifacts (kept out of git; track manifests instead)
+data/raw/**
+data/audio/**
+!data/**/.gitkeep
+models/
+outputs/**
+!outputs/.gitkeep
+*.wav
+*.flac
+*.mp3
+!data/eval/**/*.wav
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hf_cache/
+
+# IDE / local tooling
+.claude/
+.vscode/
+.idea/
